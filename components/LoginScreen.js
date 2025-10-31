@@ -54,7 +54,7 @@ export default function LoginScreen({ onLoginSuccess, navigation }) {
       </View>
 
       {/* Título */}
-      <Text style={styles.title}>MapaAPP 📍</Text>
+      <Text style={styles.title}>Avellaneda Unida</Text>
 
       {/* Inputs */}
       <TextInput

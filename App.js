@@ -3,23 +3,20 @@ import { Ionicons } from "@expo/vector-icons";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import { createStackNavigator } from "@react-navigation/stack";
 import { NavigationContainer } from "@react-navigation/native";
-import { registerRootComponent } from "expo";
-
-// Componentes
+import { registerRootComponent } from "expo"
+;
 import Inicio from "./components/Inicio";
 import Noticias from "./components/Noticias";
 import Mapa from "./components/mapa";
 import LoginScreen from "./components/LoginScreen";
 import RegisterScreen from "./components/RegisterScreen";
-import FotosImportantes from "./components/FotosImportantes";
+import Historia from "./components/Historia";
 
-// Contexto de idioma
 import { LanguageProvider } from "./components/LanguageContext";
 
 const Tabs = createBottomTabNavigator();
 const Stack = createStackNavigator();
 
-// Tabs principales
 function TabsNavigator() {
   return (
     <Tabs.Navigator
@@ -72,13 +69,11 @@ function App() {
             </>
           ) : (
             <>
-              {/* Tabs principales */}
               <Stack.Screen name="Main" component={TabsNavigator} />
 
-              {/* Subpágina: FotosImportantes */}
               <Stack.Screen
-                name="FotosImportantes"
-                component={FotosImportantes}
+                name="Historia"
+                component={Historia}
                 options={{
                   headerShown: true,
                   title: "Historia de Avellaneda",
@@ -94,6 +89,5 @@ function App() {
     </LanguageProvider>
   );
 }
-
 registerRootComponent(App);
 export default App;
